@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="logo.png" width="112" alt="Apps MR" />
+<img src="logo.png" width="112" alt="MR Apps" />
 
 ### Small apps that do one thing well.
 
